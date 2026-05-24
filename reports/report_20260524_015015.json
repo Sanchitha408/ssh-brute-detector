@@ -1,0 +1,38 @@
+{
+    "scan_time": "20260524_015015",
+    "summary": {
+        "total_failed_ips": 3,
+        "total_blocked_ips": 0,
+        "total_alerts": 2
+    },
+    "failed_attempts": {
+        "192.168.1.100": 6,
+        "10.10.10.50": 6,
+        "172.16.0.200": 3
+    },
+    "successful_logins": {
+        "192.168.1.50": 1
+    },
+    "targeted_usernames": {
+        "root": 6,
+        "admin": 6,
+        "user": 3
+    },
+    "blocked_ips": [],
+    "alerts": [
+        {
+            "time": "2026-05-24 01:50:15",
+            "ip": "192.168.1.100",
+            "attempts": 6,
+            "threshold": 5,
+            "message": "Brute force detected from 192.168.1.100"
+        },
+        {
+            "time": "2026-05-24 01:50:15",
+            "ip": "10.10.10.50",
+            "attempts": 6,
+            "threshold": 5,
+            "message": "Brute force detected from 10.10.10.50"
+        }
+    ]
+}
